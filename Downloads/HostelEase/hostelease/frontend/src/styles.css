@@ -1,0 +1,70 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Segoe UI', system-ui, sans-serif; background: #f3f5f9; color: #1f2937; }
+h2 { margin: 0 0 16px; }
+h3 { margin: 0 0 12px; }
+a { color: #2563eb; }
+.container { max-width: 1100px; margin: 0 auto; padding: 24px 16px 60px; }
+.center { text-align: center; margin-top: 60px; }
+.muted { color: #6b7280; }
+
+.navbar { background: #1e3a8a; color: #fff; display: flex; align-items: center; gap: 24px; padding: 12px 24px; flex-wrap: wrap; }
+.brand { font-weight: 700; font-size: 20px; }
+.links { display: flex; gap: 6px; flex: 1; flex-wrap: wrap; }
+.links a { color: #dbeafe; text-decoration: none; padding: 6px 12px; border-radius: 6px; }
+.links a.active, .links a:hover { background: #2563eb; color: #fff; }
+.user { display: flex; align-items: center; gap: 12px; }
+
+.card { background: #fff; border-radius: 10px; padding: 18px; margin-bottom: 18px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+.auth-card { max-width: 420px; margin: 40px auto; background: #fff; padding: 28px; border-radius: 12px; box-shadow: 0 4px 14px rgba(0,0,0,.1); }
+.auth-card form, .card form { display: flex; flex-direction: column; }
+.card form.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 16px; }
+.span2 { grid-column: span 2; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+
+label { font-size: 13px; font-weight: 600; margin: 10px 0 4px; display: block; }
+input, select, textarea { width: 100%; padding: 9px 10px; border: 1px solid #d1d5db; border-radius: 6px; font: inherit; background: #fff; }
+input:focus, select:focus, textarea:focus { outline: 2px solid #93c5fd; border-color: #2563eb; }
+
+.btn { background: #2563eb; color: #fff; border: 0; padding: 10px 16px; border-radius: 6px; cursor: pointer; font: inherit; margin-top: 14px; }
+.btn:hover:not(:disabled) { background: #1d4ed8; }
+.btn:disabled { opacity: .5; cursor: not-allowed; }
+.btn.small { padding: 5px 10px; font-size: 13px; margin-top: 0; }
+.btn.secondary { background: #6b7280; }
+.btn.danger { background: #dc2626; }
+.card form .btn, .auth-card form .btn { align-self: flex-start; }
+
+.alert { padding: 10px 14px; border-radius: 6px; margin-bottom: 14px; }
+.alert.error { background: #fee2e2; color: #991b1b; }
+.alert.success { background: #dcfce7; color: #166534; }
+
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid #e5e7eb; vertical-align: top; font-size: 14px; }
+th { background: #f9fafb; font-size: 13px; }
+td.actions { display: flex; gap: 6px; flex-wrap: wrap; }
+
+.badge { display: inline-block; padding: 2px 9px; border-radius: 999px; font-size: 12px; font-weight: 600; text-transform: capitalize; background: #e5e7eb; color: #374151; }
+.badge.requested, .badge.open, .badge.medium { background: #fef3c7; color: #92400e; }
+.badge.allotted, .badge.resolved, .badge.low { background: #dcfce7; color: #166534; }
+.badge.rejected, .badge.high, .badge.cancelled { background: #fee2e2; color: #991b1b; }
+.badge.in_progress { background: #dbeafe; color: #1e40af; }
+.badge.vacated { background: #e5e7eb; color: #374151; }
+.badge.role-student { background: #dbeafe; color: #1e40af; }
+.badge.role-warden { background: #fde68a; color: #92400e; }
+.badge.role-admin { background: #fecaca; color: #991b1b; }
+
+.stat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; margin-bottom: 18px; }
+.stat { background: #fff; border-radius: 10px; padding: 16px; box-shadow: 0 1px 3px rgba(0,0,0,.08); color: #6b7280; font-size: 14px; }
+.stat span { display: block; font-size: 30px; font-weight: 700; color: #1e3a8a; }
+
+.bar { height: 8px; background: #e5e7eb; border-radius: 4px; overflow: hidden; width: 120px; }
+.bar div { height: 100%; background: #2563eb; }
+
+.toolbar { display: flex; gap: 10px; align-items: center; margin-bottom: 14px; flex-wrap: wrap; }
+.toolbar label { margin: 0; }
+.toolbar select { width: auto; }
+
+@media (max-width: 700px) {
+  .two-col, .card form.grid { grid-template-columns: 1fr; }
+  .span2 { grid-column: auto; }
+}
