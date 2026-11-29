@@ -34,7 +34,7 @@ const start = async () => {
   app.listen(port, () => console.log(`Server running on port ${port}`));
 };
 
-start().catch((err) => {
-  console.error('Failed to start server:', err.message);
-  process.exit(1);
+start().catch((error) => {
+    console.error("Failed to start server:", error);
+    process.exit(1);
 });
