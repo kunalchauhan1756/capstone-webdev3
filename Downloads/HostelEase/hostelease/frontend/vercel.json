@@ -1,0 +1,9 @@
+
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://capstone-webdev3-2.onrender.com/api/:path*"
+    }
+  ]
+}
